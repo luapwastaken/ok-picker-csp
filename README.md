@@ -1,5 +1,7 @@
 # OK Picker for Clip Studio Paint
 
+**OK Picker 2.0 is in beta**, with ramps, mixing, harmony, light and palettes, for Clip Studio Paint, Photoshop and Krita: [luapwastaken/ok-picker](https://github.com/luapwastaken/ok-picker). Please report problems there. Version 1 stays available here.
+
 A floating colour picker for Clip Studio Paint (CSP) on Android tablets.
 
 OK Picker sits on top of CSP as a small square. Tap the square and a colour panel opens (square, wheel, sliders or OKLCH, with hold-value and hold-hue locks). Whatever you pick changes CSP's brush colour live, and a colour you pick in CSP's own panels shows up in the picker. It uses CSP's own Companion Mode ("Connect to smartphone"), so nothing is installed inside CSP.
